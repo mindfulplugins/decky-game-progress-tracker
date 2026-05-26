@@ -1,0 +1,9 @@
+{
+  "name": "Game Progress Tracker",
+  "author": "mindfulplugins",
+  "flags": [],
+  "publish": {
+    "overlays": [],
+    "tags": ["games", "library", "progress", "tracking"]
+  }
+}
